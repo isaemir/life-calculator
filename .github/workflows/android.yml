@@ -1,0 +1,53 @@
+# Life Calculator Android uygulaması (APK)
+# index.html ya da android klasörü her değiştiğinde (ya da Güncelleme işi zip'i açtığında)
+# APK yeniden oluşturulur ve "Releases" bölümüne Life-Calculator.apk olarak eklenir.
+# Bu dosyanın kendisi yüklendiğinde çalışmaz; android klasörü henüz yokken boşuna hata vermesin.
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'android/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-apk
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: APK oluştur
+        env:
+          LC_SIGNING: ${{ secrets.LC_SIGNING }}
+          VERSION_CODE: ${{ github.run_number }}
+        run: |
+          if [ -n "${JAVA_HOME_21_X64:-}" ]; then export JAVA_HOME="$JAVA_HOME_21_X64"; export PATH="$JAVA_HOME/bin:$PATH"; fi
+          SIG="$(printf '%s' "$LC_SIGNING" | tr -d '\r\n ')"
+          if [ -z "$SIG" ] || [ "${SIG#*:}" = "$SIG" ]; then
+            echo "::error::LC_SIGNING gizli anahtarı eksik ya da hatalı. Settings > Secrets and variables > Actions > New repository secret"
+            exit 1
+          fi
+          export KS_PASS="${SIG%%:*}"
+          echo "::add-mask::$KS_PASS"
+          export KEYSTORE="$RUNNER_TEMP/lifecalc.jks"
+          printf '%s' "${SIG#*:}" | base64 -d > "$KEYSTORE"
+          bash android/build.sh
+
+      - name: Releases bölümüne ekle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VN="$(cat build-android/version.txt)"
+          gh release create "android-${{ github.run_number }}" build-android/Life-Calculator.apk \
+            --title "Life Calculator $VN" \
+            --notes "Android telefona kurmak için aşağıdaki Life-Calculator.apk dosyasına dokun." \
+            --latest
