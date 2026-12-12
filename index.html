@@ -4602,7 +4602,7 @@ body.chat-full #view { min-height: 0; }
   const PA = window.Para;
   const STORE_KEY = 'duzenim.data.v1';
   const UI_KEY = 'duzenim.ui.v1';
-  const APP_VERSION = '5.4';
+  const APP_VERSION = '5.4.1';
   const LOCK_AFTER_MS = 60 * 1000;
   const LIST_SHORT = 8;
   const LIST_LONG = 60;
@@ -10267,9 +10267,9 @@ body.chat-full #view { min-height: 0; }
       <ol class="ai-steps">
         <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> adresini aç, Google hesabınla gir.</li>
         <li><b>Create API key</b> düğmesine bas (Türkçe görünüyorsa <b>API anahtarı oluştur</b>).</li>
-        <li>Çıkan anahtarı kopyalayıp aşağıya yapıştır.</li>
+        <li>Çıkan anahtarı (<b>AQ.</b> ya da <b>AIza</b> ile başlar) kopyalayıp aşağıya yapıştır.</li>
       </ol>
-      <input id="ai-key" class="text-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="AIza ile başlayan anahtar" aria-label="Gemini anahtarı">
+      <input id="ai-key" class="text-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="AQ. ya da AIza ile başlayan anahtar" aria-label="Gemini anahtarı">
       <p class="err" id="err-aikey"></p>
       <button class="btn primary block" id="ai-key-btn" data-action="ai-key-save">Bağlan</button>
       ${change ? '' : '<p class="hint ai-small">Ücretsizdir; günlük mesaj sınırı vardır. Anahtar yalnız bu cihazda saklanır, eşitlemeyle başka yere gitmez. Ücretsiz sürümde yazdıkların Google\'ın ürünlerini geliştirmek için kullanılabilir; çok özel bilgileri yazma.</p>'}
@@ -10733,7 +10733,8 @@ body.chat-full #view { min-height: 0; }
   async function aiKeySave() {
     const inp = $('#ai-key');
     const key = String((inp && inp.value) || '').replace(/\s+/g, '');
-    if (!/^[A-Za-z0-9_-]{30,80}$/.test(key)) { setErr('err-aikey', 'Anahtar, AIza ile başlayan uzun bir metin olmalı. Tamamını kopyaladığından emin ol.'); return; }
+    // Google 2026'dan beri yeni anahtarları "AQ." ile başlatıyor (eskiler "AIza"); ikisi de aynı başlıkla gönderilir.
+    if (!/^[A-Za-z0-9._~+\/=-]{20,512}$/.test(key)) { setErr('err-aikey', 'Anahtar, AQ. ya da AIza ile başlayan uzun bir metin olmalı. Tamamını kopyaladığından emin ol.'); return; }
     const btn = $('#ai-key-btn');
     if (btn) { btn.disabled = true; btn.textContent = 'Bağlanıyor…'; }
     try {
@@ -11254,6 +11255,9 @@ body.chat-full #view { min-height: 0; }
   /* ================= YENİLİKLER: güncellemeden sonraki ilk açılışta kısa tanıtım ================= */
   const SEEN_KEY = 'lc.seen.v1';
   const WHATS_NEW = {
+    '5.4.1': [
+      ['sparkle', 'Yeni Google anahtarları', 'Google\'ın artık verdiği AQ. ile başlayan Gemini anahtarları Asistan\'da kabul ediliyor.'],
+    ],
     '5.4': [
       ['coins', 'Döviz sekmesi', 'Canlı alış ve satış kurları, istediğin döviz ve altın, çevirici ve 30 günlük grafik. Seçtiğin kurlar Bugün\'ün üstünde.'],
       ['bell', 'Kur alarmı', 'Dolar ya da altın belirlediğin seviyeye gelince haber verir; Android ve bilgisayarda uygulama kapalıyken de.'],
@@ -11271,6 +11275,7 @@ body.chat-full #view { min-height: 0; }
       ['check', 'Küçük düzeltmeler', 'Başlıklar dar ekranda kaymıyor, yazılar daha okunur, eşitleme sorunu Bugün\'de uyarılır.'],
     ],
   };
+  WHATS_NEW['5.4.1'] = WHATS_NEW['5.4.1'].concat(WHATS_NEW['5.4']);
   function openWhatsNew() {
     const list = WHATS_NEW[APP_VERSION];
     if (!list) return;

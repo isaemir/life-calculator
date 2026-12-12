@@ -434,9 +434,9 @@
       <ol class="ai-steps">
         <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> adresini aç, Google hesabınla gir.</li>
         <li><b>Create API key</b> düğmesine bas (Türkçe görünüyorsa <b>API anahtarı oluştur</b>).</li>
-        <li>Çıkan anahtarı kopyalayıp aşağıya yapıştır.</li>
+        <li>Çıkan anahtarı (<b>AQ.</b> ya da <b>AIza</b> ile başlar) kopyalayıp aşağıya yapıştır.</li>
       </ol>
-      <input id="ai-key" class="text-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="AIza ile başlayan anahtar" aria-label="Gemini anahtarı">
+      <input id="ai-key" class="text-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="AQ. ya da AIza ile başlayan anahtar" aria-label="Gemini anahtarı">
       <p class="err" id="err-aikey"></p>
       <button class="btn primary block" id="ai-key-btn" data-action="ai-key-save">Bağlan</button>
       ${change ? '' : '<p class="hint ai-small">Ücretsizdir; günlük mesaj sınırı vardır. Anahtar yalnız bu cihazda saklanır, eşitlemeyle başka yere gitmez. Ücretsiz sürümde yazdıkların Google\'ın ürünlerini geliştirmek için kullanılabilir; çok özel bilgileri yazma.</p>'}
@@ -900,7 +900,8 @@
   async function aiKeySave() {
     const inp = $('#ai-key');
     const key = String((inp && inp.value) || '').replace(/\s+/g, '');
-    if (!/^[A-Za-z0-9_-]{30,80}$/.test(key)) { setErr('err-aikey', 'Anahtar, AIza ile başlayan uzun bir metin olmalı. Tamamını kopyaladığından emin ol.'); return; }
+    // Google 2026'dan beri yeni anahtarları "AQ." ile başlatıyor (eskiler "AIza"); ikisi de aynı başlıkla gönderilir.
+    if (!/^[A-Za-z0-9._~+\/=-]{20,512}$/.test(key)) { setErr('err-aikey', 'Anahtar, AQ. ya da AIza ile başlayan uzun bir metin olmalı. Tamamını kopyaladığından emin ol.'); return; }
     const btn = $('#ai-key-btn');
     if (btn) { btn.disabled = true; btn.textContent = 'Bağlanıyor…'; }
     try {

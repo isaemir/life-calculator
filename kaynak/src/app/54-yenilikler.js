@@ -1,6 +1,9 @@
   /* ================= YENİLİKLER: güncellemeden sonraki ilk açılışta kısa tanıtım ================= */
   const SEEN_KEY = 'lc.seen.v1';
   const WHATS_NEW = {
+    '5.4.1': [
+      ['sparkle', 'Yeni Google anahtarları', 'Google\'ın artık verdiği AQ. ile başlayan Gemini anahtarları Asistan\'da kabul ediliyor.'],
+    ],
     '5.4': [
       ['coins', 'Döviz sekmesi', 'Canlı alış ve satış kurları, istediğin döviz ve altın, çevirici ve 30 günlük grafik. Seçtiğin kurlar Bugün\'ün üstünde.'],
       ['bell', 'Kur alarmı', 'Dolar ya da altın belirlediğin seviyeye gelince haber verir; Android ve bilgisayarda uygulama kapalıyken de.'],
@@ -18,6 +21,7 @@
       ['check', 'Küçük düzeltmeler', 'Başlıklar dar ekranda kaymıyor, yazılar daha okunur, eşitleme sorunu Bugün\'de uyarılır.'],
     ],
   };
+  WHATS_NEW['5.4.1'] = WHATS_NEW['5.4.1'].concat(WHATS_NEW['5.4']);
   function openWhatsNew() {
     const list = WHATS_NEW[APP_VERSION];
     if (!list) return;

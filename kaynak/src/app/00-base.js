@@ -8,7 +8,7 @@
   const PA = window.Para;
   const STORE_KEY = 'duzenim.data.v1';
   const UI_KEY = 'duzenim.ui.v1';
-  const APP_VERSION = '5.4';
+  const APP_VERSION = '5.4.1';
   const LOCK_AFTER_MS = 60 * 1000;
   const LIST_SHORT = 8;
   const LIST_LONG = 60;

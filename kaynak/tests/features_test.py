@@ -480,7 +480,7 @@ try:
 
         print('9) 5.2: Asistan sekmesi (Gemini sohbeti, sahte Gemini)')
         gem = {'calls': [], 'mode': 'ok'}
-        GOOD = 'AIzaSyTEST_key_0123456789abcdefghijkl'
+        GOOD = 'AQ.Ab8RN6TEST-key_0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKL'   # 2026'dan beri Google anahtarı AQ. ile başlıyor
 
         def sse(text):
             parts = [text[:5], text[5:]]
@@ -517,16 +517,16 @@ try:
         tab(page, 'asistan')
         check(page.locator('.ai-setup a[href="https://aistudio.google.com/apikey"]').count() == 1, 'kurulum kartı anahtar sayfasını gösteriyor')
         page.click('[data-action="ai-key-save"]')
-        check('AIza' in page.text_content('#err-aikey'), 'boş anahtar kabul edilmiyor')
+        check('AQ.' in page.text_content('#err-aikey'), 'boş anahtar kabul edilmiyor')
         page.fill('#ai-key', 'AIzaSyWRONG_key_0123456789abcdefghijkl')
         page.click('[data-action="ai-key-save"]')
         page.wait_for_function("document.getElementById('err-aikey').textContent.includes('geçersiz')", timeout=4000)
-        check(True, 'yanlış anahtar anlaşılır hata veriyor')
+        check(True, 'yanlış anahtar anlaşılır hata veriyor (eski AIza biçimi sunucuya kadar gidiyor)')
         page.fill('#ai-key', ' ' + GOOD + ' ')
         page.click('[data-action="ai-key-save"]')
         page.wait_for_selector('.ai-chat', timeout=4000)
         cfg = page.evaluate("JSON.parse(localStorage.getItem('lc.ai.v1'))")
-        check(cfg['key'] == GOOD and cfg['models'] == ['gemini-3.8-flash', 'gemini-3.5-flash'], 'anahtar cihazda saklandı, modeller sıralandı')
+        check(cfg['key'] == GOOD and cfg['key'].startswith('AQ.') and cfg['models'] == ['gemini-3.8-flash', 'gemini-3.5-flash'], 'anahtar cihazda saklandı, modeller sıralandı')
         check('lc.ai' not in page.evaluate("localStorage.getItem('duzenim.data.v1')"), 'anahtar uygulama verisine (eşitlemeye) girmiyor')
         check(page.locator('[data-action="ai-starter"]').count() == 9, '9 hazır soru sohbette')
         page.click('[data-action="ai-starter"][data-id="harcama"]')

@@ -1,5 +1,5 @@
 /* Life Calculator - internetsiz çalışma için önbellek */
-const CACHE = 'duzenim-b8e3f6ce54';
+const CACHE = 'duzenim-c56388c16d';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', event => {
