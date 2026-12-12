@@ -1,0 +1,87 @@
+# Life Calculator güncellemesi.
+# iPhone'dan: depo köküne "Life Calculator GitHub.zip" yüklenince paket açılır, testler
+# geçerse yayına alınır; ardından site ve Android APK yeniden oluşturulur.
+# Bilgisayardan dosyalar doğrudan yüklendiğinde yalnız testler çalışır.
+name: Güncelleme
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.zip'
+      - 'kaynak/**'
+      - 'index.html'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  actions: write
+
+concurrency:
+  group: guncelleme
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Zip paketini aç
+        id: zip
+        run: |
+          shopt -s nullglob
+          zips=(*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "Yüklenmiş zip yok."; exit 0; fi
+          if [ ${#zips[@]} -gt 1 ]; then
+            echo "::error::Depo kökünde birden fazla zip var. Eskisini silip yalnız yenisini bırak."
+            exit 1
+          fi
+          z="${zips[0]}"
+          if ! unzip -Z1 "$z" | grep -qx 'index.html'; then
+            echo "::error::$z beklenen paket değil (kökünde index.html yok)."
+            exit 1
+          fi
+          # İş akışı dosyaları buradan değiştirilemez (GitHub izin vermez); onlar elle yüklenir.
+          unzip -o -q "$z" -x '.github/*' '*LC_SIGNING*'
+          git rm -q -- "$z"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Güncelleme paketi açıldı: $z"
+          echo "acildi=1" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      # Sunucunun kendi Python'u paket kurmaya izin vermeyebilir (PEP 668); ayrı Python kurulur.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Testler
+        run: |
+          if [ ! -d kaynak ]; then echo "kaynak/ klasörü yok, testler atlandı."; exit 0; fi
+          cd kaynak
+          for f in tests/*.test.js; do echo "== $f"; node "$f"; done
+          python -m pip install --quiet pillow numpy
+          python build.py > /dev/null
+          if ! cmp -s dist/index.html ../index.html; then
+            echo "::error::Yayındaki index.html kaynaktan üretilenle aynı değil."
+            exit 1
+          fi
+          echo "Testler geçti; index.html kaynaktan aynen üretiliyor."
+
+      # Bu işin yaptığı gönderim başka işleri kendiliğinden başlatmaz; site ve APK burada istenir.
+      - name: Yayına al
+        if: steps.zip.outputs.acildi == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull --rebase --autostash -q origin main
+          git push origin HEAD:main
+          gh workflow run android.yml --ref main
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null
+          echo "Yayına alındı: site ve Android APK yeniden oluşturuluyor."
