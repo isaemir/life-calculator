@@ -1,0 +1,2871 @@
+{
+ "app": "duzenim",
+ "version": 1,
+ "settings": {
+  "startDay": 10,
+  "carryNegative": true,
+  "limits": {
+   "disyemek": 300000,
+   "sigara": 250000
+  },
+  "pin": null,
+  "lastBackupAt": "2026-11-28T18:00:00.000Z",
+  "theme": "onyx",
+  "profile": {
+   "heightCm": 180,
+   "gender": "erkek",
+   "birthYear": 1990,
+   "activity": "az",
+   "goal": "ver",
+   "pace": 50
+  },
+  "study": {
+   "weeklyGoalMin": 600,
+   "focusMin": 25,
+   "shortMin": 5,
+   "longMin": 15,
+   "passLetter": "DD",
+   "finalMin": 0
+  },
+  "water": {
+   "goalMl": 2500,
+   "glassMl": 250
+  }
+ },
+ "expenses": [
+  {
+   "id": "9ac603f8-9f78-4278-bb05-492022b43a93",
+   "date": "2026-09-20",
+   "cat": "yakit",
+   "amount": 138500,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 86472,
+   "liters": 31.5
+  },
+  {
+   "id": "6eb59793-0f5a-49ff-af83-c3f7d3dc6b47",
+   "date": "2026-09-22",
+   "cat": "yakit",
+   "amount": 123300,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 86997,
+   "liters": 28.1
+  },
+  {
+   "id": "adf053a3-c9de-49f8-8cb9-f1ac700695dc",
+   "date": "2026-09-12",
+   "cat": "yakit",
+   "amount": 132000,
+   "note": "BP",
+   "createdAt": 0,
+   "km": 85290,
+   "liters": 30.1
+  },
+  {
+   "id": "fe1ca9c4-f5c1-4f8f-a286-0c3474340932",
+   "date": "2026-09-13",
+   "cat": "yakit",
+   "amount": 108700,
+   "note": "BP",
+   "createdAt": 0,
+   "km": 85879,
+   "liters": 24.8
+  },
+  {
+   "id": "871bee45-4d57-4fb9-a504-d26a803a8e78",
+   "date": "2026-09-11",
+   "cat": "yakit",
+   "amount": 136500,
+   "note": "BP",
+   "createdAt": 0,
+   "km": 84744,
+   "liters": 31.1
+  },
+  {
+   "id": "2beac794-88ca-44fa-ad3e-63011d26083b",
+   "date": "2026-09-16",
+   "cat": "evyemek",
+   "amount": 38800,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "d5dd7c32-3833-4df6-b27d-54c63242d1c6",
+   "date": "2026-09-23",
+   "cat": "evyemek",
+   "amount": 77800,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "c55ccfad-b78a-4031-93e1-2d5f0e5c0f20",
+   "date": "2026-09-17",
+   "cat": "evyemek",
+   "amount": 44200,
+   "note": "Pazar",
+   "createdAt": 0
+  },
+  {
+   "id": "9ff2bc8b-9ec9-4c3f-bbe6-79cd7358d170",
+   "date": "2026-09-23",
+   "cat": "evyemek",
+   "amount": 41000,
+   "note": "Pazar",
+   "createdAt": 0
+  },
+  {
+   "id": "858c1d62-bb69-4e97-9113-de4d75aecb70",
+   "date": "2026-09-13",
+   "cat": "evyemek",
+   "amount": 57800,
+   "note": "Pazar",
+   "createdAt": 0
+  },
+  {
+   "id": "5460ba55-f0fc-44a7-a621-6b7d8547e288",
+   "date": "2026-09-30",
+   "cat": "evyemek",
+   "amount": 41300,
+   "note": "Pazar",
+   "createdAt": 0
+  },
+  {
+   "id": "594cece6-8bb4-444c-b730-92ad30642d65",
+   "date": "2026-09-28",
+   "cat": "evyemek",
+   "amount": 75600,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "6dded931-96b4-4d41-91d6-e8968bb7a040",
+   "date": "2026-09-17",
+   "cat": "disyemek",
+   "amount": 22300,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "38c90150-e749-4730-a320-ab8e0bb5d075",
+   "date": "2026-10-07",
+   "cat": "disyemek",
+   "amount": 26800,
+   "note": "Kebapçı",
+   "createdAt": 0
+  },
+  {
+   "id": "822b6f2e-916f-4db7-a055-1833d62e3941",
+   "date": "2026-09-23",
+   "cat": "disyemek",
+   "amount": 27300,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "d4c3c014-a2f2-476a-abc3-ebc967bd01c3",
+   "date": "2026-09-13",
+   "cat": "disyemek",
+   "amount": 49200,
+   "note": "Kebapçı",
+   "createdAt": 0
+  },
+  {
+   "id": "3f6fdd23-710c-47b6-a4b3-2df210fe27b7",
+   "date": "2026-09-27",
+   "cat": "disyemek",
+   "amount": 54900,
+   "note": "Öğle yemeği",
+   "createdAt": 0
+  },
+  {
+   "id": "623a2db4-c16a-4919-ac88-b3a5ade8d81e",
+   "date": "2026-09-13",
+   "cat": "disyemek",
+   "amount": 49700,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "4a4ef424-0499-45ee-8066-1a3a7b80ca8b",
+   "date": "2026-09-30",
+   "cat": "disyemek",
+   "amount": 29600,
+   "note": "Kebapçı",
+   "createdAt": 0
+  },
+  {
+   "id": "3a279e9b-cdd2-41e0-89c0-07c01eeb7aa9",
+   "date": "2026-09-13",
+   "cat": "disyemek",
+   "amount": 48000,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "a83045d2-3e01-4026-a17b-bb7f838e188f",
+   "date": "2026-09-12",
+   "cat": "sigara",
+   "amount": 10900,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "975bf754-2bf6-4cf1-a52e-1e4b6a2d1f6e",
+   "date": "2026-09-29",
+   "cat": "sigara",
+   "amount": 10300,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "4b1a9693-35dc-4e88-99c9-1cebcfefb429",
+   "date": "2026-10-01",
+   "cat": "sigara",
+   "amount": 10800,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "1c00022b-e1a3-4ac2-8534-02adc43c8ba3",
+   "date": "2026-10-04",
+   "cat": "sigara",
+   "amount": 10500,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "bc0fc3cd-d473-4474-8151-4028b73f8763",
+   "date": "2026-09-28",
+   "cat": "sigara",
+   "amount": 10700,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "84cc2552-d50c-4ef1-8f7a-a5ba67161d6c",
+   "date": "2026-09-19",
+   "cat": "sigara",
+   "amount": 10300,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "be121866-5718-421f-b064-585d29a09e1f",
+   "date": "2026-10-02",
+   "cat": "sigara",
+   "amount": 10300,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "293d04c1-e45a-4f14-90de-627e38ef9b7d",
+   "date": "2026-09-28",
+   "cat": "sigara",
+   "amount": 10400,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "30f5e190-c15f-406d-868f-5afc67f0ff65",
+   "date": "2026-10-08",
+   "cat": "sigara",
+   "amount": 10500,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "1c72aa92-6d8d-4a0c-a000-981ed57fdd37",
+   "date": "2026-09-19",
+   "cat": "sigara",
+   "amount": 10900,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "e0580454-e0f0-43ab-bf9a-9b1a81d79097",
+   "date": "2026-09-13",
+   "cat": "sigara",
+   "amount": 10800,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "6bae8921-e1a8-426c-a787-131f84cf9906",
+   "date": "2026-09-15",
+   "cat": "sigara",
+   "amount": 10500,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "05451278-3f13-4c99-8b1d-7f6c87aea53e",
+   "date": "2026-10-09",
+   "cat": "fatura",
+   "amount": 140100,
+   "note": "Telefon",
+   "createdAt": 0
+  },
+  {
+   "id": "07d52b43-dfdd-4633-b91d-0321eaf6168d",
+   "date": "2026-09-11",
+   "cat": "fatura",
+   "amount": 176800,
+   "note": "Elektrik",
+   "createdAt": 0
+  },
+  {
+   "id": "e22abfba-a447-4156-bb7d-547843b27f6f",
+   "date": "2026-10-04",
+   "cat": "fatura",
+   "amount": 154200,
+   "note": "İnternet",
+   "createdAt": 0
+  },
+  {
+   "id": "a8bf4f27-5eb2-41aa-91f6-dd2f7acaebd8",
+   "date": "2026-09-20",
+   "cat": "fatura",
+   "amount": 111700,
+   "note": "Telefon",
+   "createdAt": 0
+  },
+  {
+   "id": "24e5ce69-84b3-4737-aeec-665e3e3f3ff8",
+   "date": "2026-09-28",
+   "cat": "keyfi",
+   "amount": 123400,
+   "note": "Sinema",
+   "createdAt": 0
+  },
+  {
+   "id": "6a1432bb-dca6-47e8-a62a-c1ff9f4b79fc",
+   "date": "2026-10-06",
+   "cat": "keyfi",
+   "amount": 49100,
+   "note": "Kitap",
+   "createdAt": 0
+  },
+  {
+   "id": "21ced878-cb30-4f45-b1a2-d8486f02662f",
+   "date": "2026-09-25",
+   "cat": "keyfi",
+   "amount": 43300,
+   "note": "Sinema",
+   "createdAt": 0
+  },
+  {
+   "id": "c6aac0b2-c89e-431e-b1e4-8963e60ad51c",
+   "date": "2026-10-03",
+   "cat": "ekstra",
+   "amount": 75900,
+   "note": "Kuaför",
+   "createdAt": 0
+  },
+  {
+   "id": "cd141330-66cd-478b-a2ab-aa44670c12ac",
+   "date": "2026-09-30",
+   "cat": "ekstra",
+   "amount": 69500,
+   "note": "Kuaför",
+   "createdAt": 0
+  },
+  {
+   "id": "6149e39a-48e6-42f9-abd6-3135c09c34b2",
+   "date": "2026-10-19",
+   "cat": "yakit",
+   "amount": 129500,
+   "note": "BP",
+   "createdAt": 0,
+   "km": 88741,
+   "liters": 29.5
+  },
+  {
+   "id": "f96f4be5-e90b-4a2a-8d3b-1bed7c92a07f",
+   "date": "2026-10-21",
+   "cat": "yakit",
+   "amount": 92300,
+   "note": "Opet",
+   "createdAt": 0,
+   "km": 89267,
+   "liters": 21.0
+  },
+  {
+   "id": "9c2202fe-749c-4f09-9c3d-65bb17661dd2",
+   "date": "2026-10-21",
+   "cat": "yakit",
+   "amount": 107200,
+   "note": "BP",
+   "createdAt": 0,
+   "km": 89787,
+   "liters": 24.4
+  },
+  {
+   "id": "c3212d7f-ce03-4164-b0db-6beed59c92c9",
+   "date": "2026-10-13",
+   "cat": "yakit",
+   "amount": 140500,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 87548,
+   "liters": 32.0
+  },
+  {
+   "id": "c4f83d47-e2d5-4631-ac29-3059ea255e1f",
+   "date": "2026-10-16",
+   "cat": "yakit",
+   "amount": 119400,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 88152,
+   "liters": 27.2
+  },
+  {
+   "id": "63c54b4d-a077-4016-a0e9-af983ff6949e",
+   "date": "2026-11-02",
+   "cat": "evyemek",
+   "amount": 55300,
+   "note": "Migros",
+   "createdAt": 0
+  },
+  {
+   "id": "9c5befb0-de4e-4d4e-a6a7-bcab8ac64e26",
+   "date": "2026-10-22",
+   "cat": "evyemek",
+   "amount": 80800,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "27a6c11f-0e27-425f-b2d5-e23ad3f00f17",
+   "date": "2026-10-15",
+   "cat": "evyemek",
+   "amount": 75900,
+   "note": "Migros",
+   "createdAt": 0
+  },
+  {
+   "id": "2b52ca3a-86b5-4c1a-b055-b88a6840f376",
+   "date": "2026-10-27",
+   "cat": "evyemek",
+   "amount": 58400,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "923e9170-16d4-42e7-8c6f-3c8ad6811695",
+   "date": "2026-11-05",
+   "cat": "evyemek",
+   "amount": 74000,
+   "note": "Pazar",
+   "createdAt": 0
+  },
+  {
+   "id": "98660e09-ed1a-4cfb-83a3-d2f708812b57",
+   "date": "2026-10-18",
+   "cat": "evyemek",
+   "amount": 72500,
+   "note": "Migros",
+   "createdAt": 0
+  },
+  {
+   "id": "80058c75-821f-4f92-b9c9-bb68b4ba4430",
+   "date": "2026-10-31",
+   "cat": "evyemek",
+   "amount": 68900,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "8c777b7f-b5c0-4134-a6b0-71bd59410760",
+   "date": "2026-10-14",
+   "cat": "evyemek",
+   "amount": 38400,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "dc3ab0a3-9abd-455d-995d-4346a7aa1674",
+   "date": "2026-10-14",
+   "cat": "disyemek",
+   "amount": 36800,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "4db215dc-c4ad-4ed8-a7dc-6356b8462ac1",
+   "date": "2026-10-17",
+   "cat": "disyemek",
+   "amount": 25600,
+   "note": "Kebapçı",
+   "createdAt": 0
+  },
+  {
+   "id": "ecaced9f-7755-4b13-9604-2788ef632212",
+   "date": "2026-11-05",
+   "cat": "disyemek",
+   "amount": 55100,
+   "note": "Öğle yemeği",
+   "createdAt": 0
+  },
+  {
+   "id": "3a2f9ed1-8691-46b7-b6c8-b5ebb855ee43",
+   "date": "2026-10-18",
+   "cat": "disyemek",
+   "amount": 39400,
+   "note": "Öğle yemeği",
+   "createdAt": 0
+  },
+  {
+   "id": "bcf5b881-1a47-45fa-a4c0-e5387dcb34b0",
+   "date": "2026-10-14",
+   "cat": "disyemek",
+   "amount": 46400,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "1ef05167-199f-437a-ad22-1aa6db0eb46b",
+   "date": "2026-10-21",
+   "cat": "disyemek",
+   "amount": 56200,
+   "note": "Kahve",
+   "createdAt": 0
+  },
+  {
+   "id": "a88dd460-b0c9-4928-b856-89a9a25c2a05",
+   "date": "2026-10-20",
+   "cat": "sigara",
+   "amount": 10200,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "8ff4908e-84b5-4f5f-be44-272f2d76d40d",
+   "date": "2026-10-24",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "30d6d965-bbdc-4748-8960-4774ca84cd48",
+   "date": "2026-10-22",
+   "cat": "sigara",
+   "amount": 10600,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "bab50681-39d5-44d8-b6c2-0def345764b2",
+   "date": "2026-10-13",
+   "cat": "sigara",
+   "amount": 10700,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "e8bb1495-728a-4259-840b-96e6dfb6959f",
+   "date": "2026-10-11",
+   "cat": "sigara",
+   "amount": 10300,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "be06faa3-8ad0-4f98-b3b2-614d17f94ac8",
+   "date": "2026-10-16",
+   "cat": "sigara",
+   "amount": 10700,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "8a85f74a-4ca5-42f8-8086-d7320cfcb20e",
+   "date": "2026-10-13",
+   "cat": "sigara",
+   "amount": 10500,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "86a44663-7e77-4756-b71d-7b17b4f41d3a",
+   "date": "2026-10-13",
+   "cat": "sigara",
+   "amount": 10000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "d9a99a2c-5555-4f97-8ac3-bb42ce9eb784",
+   "date": "2026-10-27",
+   "cat": "sigara",
+   "amount": 10100,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "450715ef-0c51-459a-ad02-bf3d73091102",
+   "date": "2026-10-29",
+   "cat": "sigara",
+   "amount": 10000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "a5b3baff-6563-4835-810a-48895b24951f",
+   "date": "2026-11-06",
+   "cat": "sigara",
+   "amount": 10300,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "411e7396-3c0f-4130-9f24-4d56a4fadcee",
+   "date": "2026-10-14",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "33abb0b1-1f90-4155-ae70-1936acb286f6",
+   "date": "2026-11-09",
+   "cat": "fatura",
+   "amount": 111100,
+   "note": "İnternet",
+   "createdAt": 0
+  },
+  {
+   "id": "0b211859-48da-44c7-8589-7b27727ff3b5",
+   "date": "2026-10-25",
+   "cat": "fatura",
+   "amount": 65100,
+   "note": "Elektrik",
+   "createdAt": 0
+  },
+  {
+   "id": "8dbc27d8-f245-4578-b694-828b7b159520",
+   "date": "2026-11-06",
+   "cat": "fatura",
+   "amount": 139900,
+   "note": "Telefon",
+   "createdAt": 0
+  },
+  {
+   "id": "02e3241b-ff51-43af-b707-220232ef341f",
+   "date": "2026-10-25",
+   "cat": "fatura",
+   "amount": 139000,
+   "note": "İnternet",
+   "createdAt": 0
+  },
+  {
+   "id": "1310323e-cfd2-400a-976f-3a16855905cb",
+   "date": "2026-10-12",
+   "cat": "keyfi",
+   "amount": 44700,
+   "note": "Sinema",
+   "createdAt": 0
+  },
+  {
+   "id": "c45ca197-9b3e-4358-93e9-e4357785a803",
+   "date": "2026-11-02",
+   "cat": "keyfi",
+   "amount": 65000,
+   "note": "Maç bileti",
+   "createdAt": 0
+  },
+  {
+   "id": "7437c90f-0703-4155-a0e6-2cc4dc89a55e",
+   "date": "2026-10-18",
+   "cat": "keyfi",
+   "amount": 79000,
+   "note": "Maç bileti",
+   "createdAt": 0
+  },
+  {
+   "id": "db965adb-2948-45c4-9f1d-40d853585bdb",
+   "date": "2026-10-15",
+   "cat": "keyfi",
+   "amount": 82800,
+   "note": "Sinema",
+   "createdAt": 0
+  },
+  {
+   "id": "e4e9dc32-c8cc-4d41-946c-1b5c47999fa4",
+   "date": "2026-10-16",
+   "cat": "ekstra",
+   "amount": 60000,
+   "note": "Hediye",
+   "createdAt": 0
+  },
+  {
+   "id": "9f115209-6b5d-49c9-bd94-d5d0b4c671a9",
+   "date": "2026-11-11",
+   "cat": "yakit",
+   "amount": 140000,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 90357,
+   "liters": 31.9
+  },
+  {
+   "id": "f3c6fa9c-99ed-4b77-b4ba-4a4d50cf55cc",
+   "date": "2026-11-18",
+   "cat": "yakit",
+   "amount": 135000,
+   "note": "Opet",
+   "createdAt": 0,
+   "km": 90890,
+   "liters": 30.8
+  },
+  {
+   "id": "f09dc9f6-6868-4c43-8b0b-8c9ce44d7231",
+   "date": "2026-11-27",
+   "cat": "yakit",
+   "amount": 145000,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 91424,
+   "liters": 33.0
+  },
+  {
+   "id": "6693dfb5-2afd-4381-83f4-604c965fa429",
+   "date": "2026-11-12",
+   "cat": "evyemek",
+   "amount": 86000,
+   "note": "Migros",
+   "createdAt": 0
+  },
+  {
+   "id": "3f21dd21-2410-407a-a3a6-cb6d19aeea29",
+   "date": "2026-11-19",
+   "cat": "evyemek",
+   "amount": 64000,
+   "note": "Pazar",
+   "createdAt": 0
+  },
+  {
+   "id": "054727ff-f819-496c-8825-a29660e08ae5",
+   "date": "2026-11-26",
+   "cat": "evyemek",
+   "amount": 92000,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "5dbbc448-cd93-46fe-b104-89107a495db9",
+   "date": "2026-12-02",
+   "cat": "evyemek",
+   "amount": 51000,
+   "note": "Market",
+   "createdAt": 0
+  },
+  {
+   "id": "10c4925c-7f91-4aaa-be1b-d8171ecfb6d9",
+   "date": "2026-11-14",
+   "cat": "disyemek",
+   "amount": 42000,
+   "note": "Öğle yemeği",
+   "createdAt": 0
+  },
+  {
+   "id": "50210657-bcf1-4def-8890-538ed09680b0",
+   "date": "2026-11-21",
+   "cat": "disyemek",
+   "amount": 68000,
+   "note": "Kebapçı",
+   "createdAt": 0
+  },
+  {
+   "id": "312de77c-a51d-4eae-9ce4-d6d10968c56f",
+   "date": "2026-11-29",
+   "cat": "disyemek",
+   "amount": 95000,
+   "note": "Arkadaşlarla",
+   "createdAt": 0
+  },
+  {
+   "id": "009d285b-f2e4-4d5b-9990-7f336659c224",
+   "date": "2026-12-03",
+   "cat": "disyemek",
+   "amount": 38000,
+   "note": "Öğle yemeği",
+   "createdAt": 0
+  },
+  {
+   "id": "ad1a03ce-ec06-4bc8-8ba9-d10e041a5af1",
+   "date": "2026-11-10",
+   "cat": "fatura",
+   "amount": 115000,
+   "note": "Elektrik",
+   "createdAt": 0
+  },
+  {
+   "id": "66b104bd-cc0e-4d8c-b933-298d9d313bc2",
+   "date": "2026-11-15",
+   "cat": "fatura",
+   "amount": 78000,
+   "note": "İnternet",
+   "createdAt": 0
+  },
+  {
+   "id": "8c495503-1a66-45c2-afe6-80200a53c15a",
+   "date": "2026-11-25",
+   "cat": "fatura",
+   "amount": 138000,
+   "note": "Doğalgaz",
+   "createdAt": 0
+  },
+  {
+   "id": "e45f4064-5d16-418f-a7e4-d3af16a6029a",
+   "date": "2026-11-16",
+   "cat": "keyfi",
+   "amount": 45000,
+   "note": "Sinema",
+   "createdAt": 0
+  },
+  {
+   "id": "5f0b7c65-1e59-4aa1-a3c4-34c37767fef3",
+   "date": "2026-11-30",
+   "cat": "keyfi",
+   "amount": 70000,
+   "note": "Maç bileti",
+   "createdAt": 0
+  },
+  {
+   "id": "63184153-2454-4f32-beb7-e24f887c5e3a",
+   "date": "2026-11-23",
+   "cat": "ekstra",
+   "amount": 50000,
+   "note": "Hediye",
+   "createdAt": 0
+  },
+  {
+   "id": "b181e9e3-d3d6-40e8-8121-7bfe512a43ed",
+   "date": "2026-12-03",
+   "cat": "yakit",
+   "amount": 150000,
+   "note": "Shell",
+   "createdAt": 0,
+   "km": 91986,
+   "liters": 34.2
+  },
+  {
+   "id": "d851e157-de4a-4c76-a7a2-496912c8c90e",
+   "date": "2026-11-11",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "f6072de1-424e-4a5b-bbe6-9d91cb6c039c",
+   "date": "2026-11-12",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "d9982df3-a490-48a5-a16c-5e7d30a02e86",
+   "date": "2026-11-13",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "2663dbc2-517e-4d33-a199-5e220e337685",
+   "date": "2026-11-14",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "c79ace49-9fe1-4327-b789-770d44cdd99d",
+   "date": "2026-11-15",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "0831c238-eee3-471c-ad14-d1f98918d4e9",
+   "date": "2026-11-16",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "88d53093-4a69-4e01-a5e7-8867556d04f4",
+   "date": "2026-11-17",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "bb3c653c-1bd5-441f-8a0d-d8cd14040259",
+   "date": "2026-11-18",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "6df1bfd9-0ff3-4191-a0ed-6466a2beff1d",
+   "date": "2026-11-19",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "b39523f4-5c6f-4d85-a7ec-d87b934b7f0b",
+   "date": "2026-11-20",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "975081e8-d834-4ffd-ba12-c12becdef88b",
+   "date": "2026-11-21",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "b0696983-4d03-4756-a587-ecd38e869692",
+   "date": "2026-11-22",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "bd2d52b6-ef48-4b4d-8ecf-695c38f20da8",
+   "date": "2026-11-23",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "d70f558d-39d4-4120-b102-dbe752d46843",
+   "date": "2026-11-24",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "ce4937f5-d27f-424a-a8fd-3ca3c21d01ea",
+   "date": "2026-11-25",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "15303c73-2b24-4cec-af77-55aefc224ebb",
+   "date": "2026-11-26",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "c0149470-5237-4438-9877-88725f4977fe",
+   "date": "2026-11-27",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "ff3bd7ce-1538-4cee-b1f5-81de6b7dd81e",
+   "date": "2026-11-28",
+   "cat": "sigara",
+   "amount": 11000,
+   "note": "",
+   "createdAt": 0
+  }
+ ],
+ "incomes": [
+  {
+   "id": "688ed379-f11c-411d-8b8d-f69dc3e69324",
+   "date": "2026-09-10",
+   "type": "maas",
+   "amount": 3200000,
+   "note": "",
+   "toNext": false,
+   "createdAt": 0
+  },
+  {
+   "id": "4e7222ef-ef65-4a08-87c1-dac09cb325f3",
+   "date": "2026-10-10",
+   "type": "maas",
+   "amount": 3200000,
+   "note": "",
+   "toNext": false,
+   "createdAt": 0
+  },
+  {
+   "id": "f9aae946-7c08-4dd5-bc1c-2f593088b97f",
+   "date": "2026-11-10",
+   "type": "maas",
+   "amount": 3200000,
+   "note": "",
+   "toNext": false,
+   "createdAt": 0
+  },
+  {
+   "id": "525a860d-1639-469d-8223-6e5acd9964e9",
+   "date": "2026-10-22",
+   "type": "kazanilan",
+   "amount": 250000,
+   "note": "Hafta sonu işi",
+   "toNext": false,
+   "createdAt": 0
+  },
+  {
+   "id": "84bfb6d9-2278-474a-a492-6adf1b94c6b1",
+   "date": "2026-11-24",
+   "type": "alinan",
+   "amount": 150000,
+   "note": "Kardeşimden",
+   "toNext": false,
+   "createdAt": 0
+  }
+ ],
+ "weights": [
+  {
+   "id": "aaaf5b4f-4756-4812-8b7a-c9893cc1f347",
+   "date": "2026-10-05",
+   "kg": 87.2,
+   "createdAt": 0
+  },
+  {
+   "id": "9a59b006-0322-4c51-8c93-05c068173333",
+   "date": "2026-10-19",
+   "kg": 86.8,
+   "createdAt": 1
+  },
+  {
+   "id": "14caf282-1a62-4e6d-9764-154ec724c3da",
+   "date": "2026-11-02",
+   "kg": 86.1,
+   "createdAt": 2
+  },
+  {
+   "id": "309f7e45-eccc-425c-95b7-c953ae09999f",
+   "date": "2026-11-09",
+   "kg": 85.9,
+   "createdAt": 3
+  },
+  {
+   "id": "7031e23b-8936-4ef1-b1af-2650cf63b07e",
+   "date": "2026-11-16",
+   "kg": 85.4,
+   "createdAt": 4
+  },
+  {
+   "id": "c9d2e121-da2e-4b6c-ae1c-d055e64aa41d",
+   "date": "2026-11-23",
+   "kg": 85.2,
+   "createdAt": 5
+  },
+  {
+   "id": "d75b3aca-a458-4550-bc83-8c2cb7bcc410",
+   "date": "2026-11-30",
+   "kg": 84.9,
+   "createdAt": 6
+  },
+  {
+   "id": "d1a6bdcf-0317-4668-8dd8-019cb4a7428b",
+   "date": "2026-12-03",
+   "kg": 84.6,
+   "createdAt": 7
+  }
+ ],
+ "foods": [
+  {
+   "id": "ae6dfcb0-cc8d-4027-ac6c-760645caf9a9",
+   "date": "2026-11-30",
+   "meal": "kahvalti",
+   "desc": "Yağda yumurta",
+   "kcal": 700,
+   "protein": 28,
+   "carb": 4,
+   "fat": 56,
+   "createdAt": 0
+  },
+  {
+   "id": "f7f60ae3-7922-461a-aa8b-d20014f30554",
+   "date": "2026-11-30",
+   "meal": "ogle",
+   "desc": "Mercimek çorbası ve ekmek",
+   "kcal": 420,
+   "protein": 18,
+   "carb": 62,
+   "fat": 10,
+   "createdAt": 1
+  },
+  {
+   "id": "c1fb37fc-8d67-40ec-a5e9-c3d95ba4e829",
+   "date": "2026-11-30",
+   "meal": "aksam",
+   "desc": "Tavuk sote, pilav",
+   "kcal": 780,
+   "protein": 45,
+   "carb": 80,
+   "fat": 26,
+   "createdAt": 2
+  },
+  {
+   "id": "eb213210-3631-466a-8fcd-2ad6e33eb565",
+   "date": "2026-12-01",
+   "meal": "kahvalti",
+   "desc": "Peynirli tost",
+   "kcal": 450,
+   "protein": 20,
+   "carb": 40,
+   "fat": 22,
+   "createdAt": 3
+  },
+  {
+   "id": "2bb8ca73-4338-42d4-aff3-c8fb91720f8f",
+   "date": "2026-12-01",
+   "meal": "ogle",
+   "desc": "Lahmacun (2 adet)",
+   "kcal": 1100,
+   "protein": 40,
+   "carb": 130,
+   "fat": 38,
+   "createdAt": 4
+  },
+  {
+   "id": "53575baa-abf7-4fa7-8821-fec6a5b93434",
+   "date": "2026-12-01",
+   "meal": "aksam",
+   "desc": "Izgara köfte, salata",
+   "kcal": 650,
+   "protein": 42,
+   "carb": 15,
+   "fat": 45,
+   "createdAt": 5
+  },
+  {
+   "id": "7d769447-bdc3-4a8c-811d-cdd21d456776",
+   "date": "2026-12-01",
+   "meal": "ara",
+   "desc": "Muz",
+   "kcal": 105,
+   "protein": 1,
+   "carb": 27,
+   "fat": 0,
+   "createdAt": 6
+  },
+  {
+   "id": "756f587a-ae2d-4126-8b15-bf1b7088d856",
+   "date": "2026-12-02",
+   "meal": "kahvalti",
+   "desc": "Yağda yumurta",
+   "kcal": 700,
+   "protein": 28,
+   "carb": 4,
+   "fat": 56,
+   "createdAt": 7
+  },
+  {
+   "id": "cab18af2-d4ad-4d71-8c54-d5b4ff83d30c",
+   "date": "2026-12-02",
+   "meal": "ogle",
+   "desc": "Döner dürüm",
+   "kcal": 850,
+   "protein": 38,
+   "carb": 85,
+   "fat": 38,
+   "createdAt": 8
+  },
+  {
+   "id": "5046b40d-891a-485c-9b2c-86c33c033ca8",
+   "date": "2026-12-02",
+   "meal": "aksam",
+   "desc": "Zeytinyağlı fasulye, yoğurt",
+   "kcal": 420,
+   "protein": 14,
+   "carb": 40,
+   "fat": 22,
+   "createdAt": 9
+  },
+  {
+   "id": "aadc292b-d198-43b1-bc7b-21b585e68cca",
+   "date": "2026-12-03",
+   "meal": "kahvalti",
+   "desc": "Simit, peynir, çay",
+   "kcal": 520,
+   "protein": 18,
+   "carb": 70,
+   "fat": 18,
+   "createdAt": 10
+  },
+  {
+   "id": "806f063e-12d0-4be4-813c-68bf1f0379a1",
+   "date": "2026-12-03",
+   "meal": "ogle",
+   "desc": "Kuru fasulye pilav",
+   "kcal": 750,
+   "protein": 28,
+   "carb": 110,
+   "fat": 18,
+   "createdAt": 11
+  },
+  {
+   "id": "6e4da61b-d534-4aca-84ce-c2792db349c4",
+   "date": "2026-12-03",
+   "meal": "aksam",
+   "desc": "Somon, sebze",
+   "kcal": 560,
+   "protein": 38,
+   "carb": 20,
+   "fat": 34,
+   "createdAt": 12
+  },
+  {
+   "id": "cf45e7de-9991-40e8-9cdd-6f26b2c2d2da",
+   "date": "2026-12-04",
+   "meal": "kahvalti",
+   "desc": "Yağda yumurta",
+   "kcal": 700,
+   "protein": 28,
+   "carb": 4,
+   "fat": 56,
+   "createdAt": 13
+  },
+  {
+   "id": "a83d2324-93bd-43d1-b870-8cd4c611bd09",
+   "date": "2026-12-04",
+   "meal": "ogle",
+   "desc": "Tavuk dürüm",
+   "kcal": 620,
+   "protein": 36,
+   "carb": 60,
+   "fat": 22,
+   "createdAt": 14
+  }
+ ],
+ "courses": [
+  {
+   "id": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "name": "ELT Methods",
+   "teacher": "Doç. Dr. Selin Aydın",
+   "akts": 5,
+   "comps": [
+    {
+     "id": "e8be6ddd-c312-42a6-83b1-cfd0a2f0d414",
+     "name": "Vize",
+     "pct": 40,
+     "score": 78
+    },
+    {
+     "id": "400f3664-19a9-4eee-a24f-ae7bfd05aeec",
+     "name": "Final",
+     "pct": 60,
+     "score": null
+    }
+   ],
+   "topics": [
+    {
+     "id": "6d3ad466-02a9-4a47-882a-8add59ffdf3f",
+     "title": "Grammar-Translation Method",
+     "st": "calisildi"
+    },
+    {
+     "id": "a3543743-493f-4bad-92aa-fad6f4cb3fcb",
+     "title": "Direct Method",
+     "st": "calisildi"
+    },
+    {
+     "id": "94b87ce1-6245-45a6-8f4d-a1c64efe8d04",
+     "title": "Audio-Lingual Method",
+     "st": "tekrar"
+    },
+    {
+     "id": "22912c44-f3c7-4f29-a8f5-f719ea3de5bc",
+     "title": "Communicative Language Teaching",
+     "st": "calisildi"
+    },
+    {
+     "id": "aba3fbdc-c009-4164-b3c0-a850d22faecb",
+     "title": "Task-Based Learning",
+     "st": "tekrar"
+    },
+    {
+     "id": "556a36ba-1548-42bb-8225-b74d41f11265",
+     "title": "Total Physical Response",
+     "st": "yok"
+    },
+    {
+     "id": "56a8eb1e-592d-4d2c-a43b-a12740bb3034",
+     "title": "Suggestopedia",
+     "st": "yok"
+    },
+    {
+     "id": "5385b25c-dac2-4495-9f33-5e147d3162d0",
+     "title": "Content and Language Integrated Learning",
+     "st": "yok"
+    }
+   ],
+   "slots": [
+    {
+     "id": "032c5044-98f0-4f7e-adcf-4f710e0381f0",
+     "day": 1,
+     "start": "09:00",
+     "end": "10:50",
+     "place": "B-204"
+    },
+    {
+     "id": "666eaca5-e9d1-4e41-b580-9ebda211ddbb",
+     "day": 5,
+     "start": "13:00",
+     "end": "14:50",
+     "place": "B-204"
+    }
+   ],
+   "absences": 4,
+   "absLimit": 14,
+   "createdAt": 1
+  },
+  {
+   "id": "c59cdce8-1278-4077-9fc0-86fe4e7be48b",
+   "name": "Dilbilim",
+   "teacher": "Dr. Murat Kaya",
+   "akts": 4,
+   "comps": [
+    {
+     "id": "86e7c4dc-b0b1-44a2-899a-f5578b84205b",
+     "name": "Vize",
+     "pct": 40,
+     "score": 65
+    },
+    {
+     "id": "025b58f4-e837-4f9a-b30f-193d001059b7",
+     "name": "Final",
+     "pct": 60,
+     "score": null
+    }
+   ],
+   "topics": [
+    {
+     "id": "82be4219-2db2-4f3a-be15-9a10e803c416",
+     "title": "Fonetik",
+     "st": "calisildi"
+    },
+    {
+     "id": "850e272e-8954-4e91-9bb2-2c540ee8723e",
+     "title": "Fonoloji",
+     "st": "tekrar"
+    },
+    {
+     "id": "1a3b0138-1168-4597-a42c-6c38e2504cac",
+     "title": "Morfoloji",
+     "st": "yok"
+    },
+    {
+     "id": "b2c79bc4-cece-4ee1-a6db-618f41bed86b",
+     "title": "Sözdizimi",
+     "st": "yok"
+    }
+   ],
+   "slots": [
+    {
+     "id": "c033b2c4-f874-4771-b771-6baf08ddd6ec",
+     "day": 2,
+     "start": "10:00",
+     "end": "11:50",
+     "place": "A-101"
+    }
+   ],
+   "absences": 10,
+   "absLimit": 12,
+   "createdAt": 2
+  },
+  {
+   "id": "ffc64107-1dce-4f2e-af8a-a6b781c44a65",
+   "name": "Akademik Yazma",
+   "teacher": "Öğr. Gör. Zeynep Çelik",
+   "akts": 3,
+   "comps": [
+    {
+     "id": "fb325720-6283-445c-bb87-04750a2dbf1b",
+     "name": "Ödev",
+     "pct": 30,
+     "score": 85
+    },
+    {
+     "id": "dc083f55-3cc9-4e72-9757-5c11527bdd0d",
+     "name": "Vize",
+     "pct": 30,
+     "score": 80
+    },
+    {
+     "id": "b23787cf-6326-4e4f-b8de-8c9f226d90b8",
+     "name": "Final",
+     "pct": 40,
+     "score": 88
+    }
+   ],
+   "topics": [],
+   "slots": [
+    {
+     "id": "81c63db0-90eb-43bc-88ba-b2265ca44501",
+     "day": 3,
+     "start": "13:00",
+     "end": "14:50",
+     "place": "D-305"
+    }
+   ],
+   "absences": 1,
+   "absLimit": 14,
+   "createdAt": 3
+  },
+  {
+   "id": "96034481-10cf-4bb6-ab27-a96c6e013a0c",
+   "name": "Eğitim Psikolojisi",
+   "teacher": "Prof. Dr. Ayten Yıldız",
+   "akts": 3,
+   "comps": [
+    {
+     "id": "0f69f002-26d8-4fc8-9a7c-44e6d660e22d",
+     "name": "Vize",
+     "pct": 40,
+     "score": 92
+    },
+    {
+     "id": "01318d8c-cf34-4ba9-9e7e-affe0a0767b8",
+     "name": "Final",
+     "pct": 60,
+     "score": 90
+    }
+   ],
+   "topics": [],
+   "slots": [
+    {
+     "id": "688957ab-0c88-4c81-913d-f1adce7849ad",
+     "day": 4,
+     "start": "15:00",
+     "end": "16:50",
+     "place": "Amfi 2"
+    }
+   ],
+   "absences": 0,
+   "absLimit": 14,
+   "createdAt": 4
+  },
+  {
+   "id": "26472787-f974-46bb-9566-9bf5ef8a8f8d",
+   "name": "Öğretim İlke ve Yöntemleri",
+   "teacher": "Dr. Kerem Demir",
+   "akts": 4,
+   "comps": [
+    {
+     "id": "1fff00b5-ecce-498f-a53c-e02c09b4c253",
+     "name": "Vize",
+     "pct": 40,
+     "score": null
+    },
+    {
+     "id": "a007418c-41d8-41c4-a871-5aeb820a4187",
+     "name": "Final",
+     "pct": 60,
+     "score": null
+    }
+   ],
+   "topics": [],
+   "slots": [
+    {
+     "id": "80c96819-647b-41c1-8fe0-95d39fc95335",
+     "day": 5,
+     "start": "09:00",
+     "end": "10:50",
+     "place": "C-12"
+    }
+   ],
+   "absences": 2,
+   "absLimit": 14,
+   "createdAt": 5
+  }
+ ],
+ "tasks": [
+  {
+   "id": "3c0fa0c4-28c8-4943-b3e7-f01c65bac2fb",
+   "courseId": "ffc64107-1dce-4f2e-af8a-a6b781c44a65",
+   "type": "odev",
+   "title": "Reflection paper",
+   "date": "2026-12-05",
+   "time": "23:59",
+   "done": false,
+   "note": "Moodle üzerinden, en az 800 kelime",
+   "createdAt": 0
+  },
+  {
+   "id": "a7af9ebf-de81-4ebd-9e97-42d917f9cf8c",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "type": "sunum",
+   "title": "Ders planı sunumu",
+   "date": "2026-12-07",
+   "time": "09:00",
+   "done": false,
+   "note": "15 dakika, grup çalışması",
+   "createdAt": 0
+  },
+  {
+   "id": "326b55bb-71d0-470b-a0d3-8c82f60092ef",
+   "courseId": "c59cdce8-1278-4077-9fc0-86fe4e7be48b",
+   "type": "sinav",
+   "title": "Quiz 2",
+   "date": "2026-12-11",
+   "time": "10:00",
+   "done": false,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "3b22f16f-26c3-4661-9a81-4bec88a5558c",
+   "courseId": "26472787-f974-46bb-9566-9bf5ef8a8f8d",
+   "type": "odev",
+   "title": "Gözlem raporu",
+   "date": "2026-12-03",
+   "time": null,
+   "done": false,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "bc38274a-d96f-4079-930b-11c991bcf77f",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "type": "sinav",
+   "title": "Final",
+   "date": "2027-01-12",
+   "time": null,
+   "done": false,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "2f0938a8-3b6e-4707-96f5-25f718c5fde8",
+   "courseId": "96034481-10cf-4bb6-ab27-a96c6e013a0c",
+   "type": "odev",
+   "title": "Kitap özeti",
+   "date": "2026-11-28",
+   "time": null,
+   "done": true,
+   "note": "",
+   "createdAt": 0
+  }
+ ],
+ "sessions": [
+  {
+   "id": "8ab03252-6bb1-4be1-8418-740eca3f7d3f",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "date": "2026-11-28",
+   "minutes": 30,
+   "createdAt": 0
+  },
+  {
+   "id": "c9007907-fe90-4966-8408-a386241ec63e",
+   "courseId": null,
+   "date": "2026-11-29",
+   "minutes": 40,
+   "createdAt": 0
+  },
+  {
+   "id": "0703643c-5814-4306-89b1-f514c4ff9ae0",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "date": "2026-11-30",
+   "minutes": 50,
+   "createdAt": 0
+  },
+  {
+   "id": "2b656f50-c427-4f66-818a-6f825f67a62a",
+   "courseId": "c59cdce8-1278-4077-9fc0-86fe4e7be48b",
+   "date": "2026-11-30",
+   "minutes": 25,
+   "createdAt": 0
+  },
+  {
+   "id": "91b4a5aa-3fd0-4416-a8ce-77e9184dbc1a",
+   "courseId": "ffc64107-1dce-4f2e-af8a-a6b781c44a65",
+   "date": "2026-12-01",
+   "minutes": 75,
+   "createdAt": 0
+  },
+  {
+   "id": "ff597cfe-d5eb-4bc9-82f8-001d7711dc8b",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "date": "2026-12-02",
+   "minutes": 25,
+   "createdAt": 0
+  },
+  {
+   "id": "ab34e99c-d3ed-4de1-b4b1-1ae64e2b2514",
+   "courseId": "26472787-f974-46bb-9566-9bf5ef8a8f8d",
+   "date": "2026-12-02",
+   "minutes": 50,
+   "createdAt": 0
+  },
+  {
+   "id": "77c2a3c2-e89a-4396-ac8d-aa5dcf140deb",
+   "courseId": "c59cdce8-1278-4077-9fc0-86fe4e7be48b",
+   "date": "2026-12-03",
+   "minutes": 50,
+   "createdAt": 0
+  },
+  {
+   "id": "c87d59b6-2018-4504-9d41-ef3f82f5e967",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "date": "2026-12-03",
+   "minutes": 25,
+   "createdAt": 0
+  },
+  {
+   "id": "bc8906c9-a5ac-408b-8feb-0e023caee609",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "date": "2026-12-04",
+   "minutes": 50,
+   "createdAt": 0
+  }
+ ],
+ "cards": [
+  {
+   "id": "f97054e5-24b5-4791-8902-229df6b4d9b4",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "scaffolding",
+   "back": "öğrenciye geçici destek verme",
+   "box": 1,
+   "due": "2026-12-04",
+   "createdAt": 0
+  },
+  {
+   "id": "ce4ea370-1fb5-4344-9831-0be17a48f1c1",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "washback",
+   "back": "sınavın öğretim üzerindeki etkisi",
+   "box": 1,
+   "due": "2026-12-03",
+   "createdAt": 1
+  },
+  {
+   "id": "f3e0205f-ae2e-4e42-8c83-261bc905e76f",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "realia",
+   "back": "derste kullanılan gerçek nesneler",
+   "box": 2,
+   "due": "2026-12-04",
+   "createdAt": 2
+  },
+  {
+   "id": "23ca969d-6562-411a-9ee8-447a8e30ecdd",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "drilling",
+   "back": "kalıpları tekrar ettirerek pekiştirme",
+   "box": 2,
+   "due": "2026-12-02",
+   "createdAt": 3
+  },
+  {
+   "id": "d92065cb-6c18-449c-9f3c-4331ed2e6434",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "elicitation",
+   "back": "bilgiyi öğrenciden çekip çıkarma",
+   "box": 1,
+   "due": "2026-12-04",
+   "createdAt": 4
+  },
+  {
+   "id": "8cf8fd84-34ca-44bf-aecc-22484c96241c",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "fossilization",
+   "back": "hatanın kalıcı hale gelmesi",
+   "box": 3,
+   "due": "2026-12-04",
+   "createdAt": 5
+  },
+  {
+   "id": "7909aa6d-88a3-46a5-92cd-1d637aa8dfa4",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "interlanguage",
+   "back": "ara dil",
+   "box": 3,
+   "due": "2026-12-01",
+   "createdAt": 6
+  },
+  {
+   "id": "6200efdd-4484-4f9b-86f7-b224004a2d7d",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "affective filter",
+   "back": "duygusal süzgeç",
+   "box": 4,
+   "due": "2026-12-10",
+   "createdAt": 7
+  },
+  {
+   "id": "34d03986-553d-41a5-aabd-e15fc814db95",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "comprehensible input",
+   "back": "anlaşılabilir girdi",
+   "box": 4,
+   "due": "2026-12-12",
+   "createdAt": 8
+  },
+  {
+   "id": "fa4daf9c-debc-4f1c-97a2-a2a157788212",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "lingua franca",
+   "back": "ortak iletişim dili",
+   "box": 5,
+   "due": "2026-12-20",
+   "createdAt": 9
+  },
+  {
+   "id": "b60472d3-d7aa-46ec-abe2-af85745c33cc",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "code-switching",
+   "back": "dil değiştirme",
+   "box": 2,
+   "due": "2026-12-06",
+   "createdAt": 10
+  },
+  {
+   "id": "d46b69dc-8bf2-4b21-943d-96be90100299",
+   "courseId": "efaa318e-7bf5-4b65-9875-4ced161aa221",
+   "front": "authentic material",
+   "back": "gerçek yaşamdan alınmış materyal",
+   "box": 3,
+   "due": "2026-12-08",
+   "createdAt": 11
+  }
+ ],
+ "timer": null,
+ "goals": [
+  {
+   "id": "ff54fff5-8ea2-48a7-8753-d7bc304c11e7",
+   "name": "Yaz tatili",
+   "target": 4000000,
+   "targetDate": "2027-07-01",
+   "archived": false,
+   "createdAt": 1
+  },
+  {
+   "id": "0d1de8f3-8e28-43d3-9000-49d61248e4f6",
+   "name": "Acil durum fonu",
+   "target": 3000000,
+   "targetDate": null,
+   "archived": false,
+   "createdAt": 2
+  }
+ ],
+ "goalMoves": [
+  {
+   "id": "f3254033-a7dd-4eb5-8ffc-4a31bd291f9e",
+   "goalId": "ff54fff5-8ea2-48a7-8753-d7bc304c11e7",
+   "date": "2026-10-12",
+   "amount": 500000,
+   "createdAt": 0
+  },
+  {
+   "id": "33c18b0a-f11b-47e1-8ee5-7aca5aec5b4d",
+   "goalId": "ff54fff5-8ea2-48a7-8753-d7bc304c11e7",
+   "date": "2026-11-11",
+   "amount": 600000,
+   "createdAt": 0
+  },
+  {
+   "id": "ba4bef49-81cc-406c-896f-bd9a27d85ef9",
+   "goalId": "0d1de8f3-8e28-43d3-9000-49d61248e4f6",
+   "date": "2026-11-11",
+   "amount": 1250000,
+   "createdAt": 0
+  },
+  {
+   "id": "be0b535c-7a82-451f-a45e-38549b4bb6a2",
+   "goalId": "ff54fff5-8ea2-48a7-8753-d7bc304c11e7",
+   "date": "2026-12-02",
+   "amount": 300000,
+   "createdAt": 0
+  }
+ ],
+ "water": [
+  {
+   "date": "2026-11-30",
+   "ml": 2250
+  },
+  {
+   "date": "2026-12-01",
+   "ml": 2500
+  },
+  {
+   "date": "2026-12-02",
+   "ml": 1750
+  },
+  {
+   "date": "2026-12-03",
+   "ml": 2000
+  },
+  {
+   "date": "2026-12-04",
+   "ml": 1500
+  }
+ ],
+ "programs": [
+  {
+   "id": "960bb4f6-d03e-4e3b-9542-588f8e7fb539",
+   "name": "A Günü · Göğüs ve omuz",
+   "exercises": [
+    {
+     "id": "a2622975-1e3d-47e4-ab78-7b248efe0529",
+     "name": "Bench press",
+     "sets": 4,
+     "reps": "8-10",
+     "weight": 60
+    },
+    {
+     "id": "764e7462-fbc6-4823-b4be-6d8d7f4a49ab",
+     "name": "Incline dumbbell press",
+     "sets": 3,
+     "reps": "10",
+     "weight": 22
+    },
+    {
+     "id": "98e7be74-4bb7-4a00-a1d7-7e3d0098e515",
+     "name": "Overhead press",
+     "sets": 3,
+     "reps": "8",
+     "weight": 35
+    },
+    {
+     "id": "6f962095-8c78-41c1-a441-bcd2c1a22ada",
+     "name": "Lateral raise",
+     "sets": 3,
+     "reps": "15",
+     "weight": 8
+    }
+   ],
+   "createdAt": 1
+  },
+  {
+   "id": "228bbfca-bf99-4743-9493-e612e3a0ec4c",
+   "name": "B Günü · Sırt ve bacak",
+   "exercises": [
+    {
+     "id": "22baf0fb-dc7f-4dcd-a0c7-2edf40f143ec",
+     "name": "Squat",
+     "sets": 4,
+     "reps": "8",
+     "weight": 80
+    },
+    {
+     "id": "0061d1f6-e1f3-4ee2-bdae-6b58fdd185ad",
+     "name": "Lat pulldown",
+     "sets": 3,
+     "reps": "10",
+     "weight": 55
+    },
+    {
+     "id": "373741b3-b3e0-4f31-af0e-7718964a6f7b",
+     "name": "Romanian deadlift",
+     "sets": 3,
+     "reps": "10",
+     "weight": 70
+    },
+    {
+     "id": "c1081a23-75cb-4baf-84a1-ade9165867a6",
+     "name": "Plank",
+     "sets": 3,
+     "reps": "45 sn",
+     "weight": null
+    }
+   ],
+   "createdAt": 2
+  }
+ ],
+ "workouts": [
+  {
+   "id": "41783ddf-522e-4622-acfe-e93d247e14bc",
+   "date": "2026-11-03",
+   "programId": "960bb4f6-d03e-4e3b-9542-588f8e7fb539",
+   "title": "A Günü · Göğüs ve omuz",
+   "items": [
+    {
+     "name": "Bench press",
+     "sets": 4,
+     "reps": "8",
+     "weight": 55,
+     "done": true
+    },
+    {
+     "name": "Incline dumbbell press",
+     "sets": 3,
+     "reps": "10",
+     "weight": 22,
+     "done": true
+    },
+    {
+     "name": "Overhead press",
+     "sets": 3,
+     "reps": "8",
+     "weight": 35,
+     "done": true
+    },
+    {
+     "name": "Lateral raise",
+     "sets": 3,
+     "reps": "15",
+     "weight": 8,
+     "done": true
+    }
+   ],
+   "minutes": 55,
+   "kcal": 310,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "a504b574-aa76-4c59-a51a-86fc8d73ea62",
+   "date": "2026-11-05",
+   "programId": "228bbfca-bf99-4743-9493-e612e3a0ec4c",
+   "title": "B Günü · Sırt ve bacak",
+   "items": [
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": "8",
+     "weight": 75,
+     "done": true
+    },
+    {
+     "name": "Lat pulldown",
+     "sets": 3,
+     "reps": "10",
+     "weight": 55,
+     "done": true
+    },
+    {
+     "name": "Romanian deadlift",
+     "sets": 3,
+     "reps": "10",
+     "weight": 70,
+     "done": true
+    },
+    {
+     "name": "Plank",
+     "sets": 3,
+     "reps": "45 sn",
+     "weight": null,
+     "done": true
+    }
+   ],
+   "minutes": 60,
+   "kcal": 380,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "d47f4197-ad17-4102-8d0b-5065e0059c02",
+   "date": "2026-11-10",
+   "programId": "960bb4f6-d03e-4e3b-9542-588f8e7fb539",
+   "title": "A Günü · Göğüs ve omuz",
+   "items": [
+    {
+     "name": "Bench press",
+     "sets": 4,
+     "reps": "8",
+     "weight": 57.5,
+     "done": true
+    },
+    {
+     "name": "Incline dumbbell press",
+     "sets": 3,
+     "reps": "10",
+     "weight": 22,
+     "done": true
+    },
+    {
+     "name": "Overhead press",
+     "sets": 3,
+     "reps": "8",
+     "weight": 35,
+     "done": true
+    },
+    {
+     "name": "Lateral raise",
+     "sets": 3,
+     "reps": "15",
+     "weight": 8,
+     "done": true
+    }
+   ],
+   "minutes": 55,
+   "kcal": 320,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "0ea6ae79-04c2-49ab-908c-438abe227cfa",
+   "date": "2026-11-12",
+   "programId": "228bbfca-bf99-4743-9493-e612e3a0ec4c",
+   "title": "B Günü · Sırt ve bacak",
+   "items": [
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": "8",
+     "weight": 77.5,
+     "done": true
+    },
+    {
+     "name": "Lat pulldown",
+     "sets": 3,
+     "reps": "10",
+     "weight": 55,
+     "done": true
+    },
+    {
+     "name": "Romanian deadlift",
+     "sets": 3,
+     "reps": "10",
+     "weight": 70,
+     "done": true
+    },
+    {
+     "name": "Plank",
+     "sets": 3,
+     "reps": "45 sn",
+     "weight": null,
+     "done": true
+    }
+   ],
+   "minutes": 60,
+   "kcal": 390,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "24c01c7b-982f-4d91-907c-46e8558e340e",
+   "date": "2026-11-15",
+   "programId": null,
+   "title": "Koşu",
+   "items": [],
+   "minutes": 35,
+   "kcal": 360,
+   "note": "Sahil yolu, 5 km",
+   "createdAt": 0
+  },
+  {
+   "id": "393ccad6-43a1-4e3c-a2f5-20d3db88e8e7",
+   "date": "2026-11-18",
+   "programId": "960bb4f6-d03e-4e3b-9542-588f8e7fb539",
+   "title": "A Günü · Göğüs ve omuz",
+   "items": [
+    {
+     "name": "Bench press",
+     "sets": 4,
+     "reps": "8",
+     "weight": 57.5,
+     "done": true
+    },
+    {
+     "name": "Incline dumbbell press",
+     "sets": 3,
+     "reps": "10",
+     "weight": 22,
+     "done": true
+    },
+    {
+     "name": "Overhead press",
+     "sets": 3,
+     "reps": "8",
+     "weight": 35,
+     "done": true
+    },
+    {
+     "name": "Lateral raise",
+     "sets": 3,
+     "reps": "15",
+     "weight": 8,
+     "done": true
+    }
+   ],
+   "minutes": 55,
+   "kcal": 320,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "26da9e10-2eb1-499f-b01e-6d8aad908316",
+   "date": "2026-11-21",
+   "programId": "228bbfca-bf99-4743-9493-e612e3a0ec4c",
+   "title": "B Günü · Sırt ve bacak",
+   "items": [
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": "8",
+     "weight": 80,
+     "done": true
+    },
+    {
+     "name": "Lat pulldown",
+     "sets": 3,
+     "reps": "10",
+     "weight": 55,
+     "done": true
+    },
+    {
+     "name": "Romanian deadlift",
+     "sets": 3,
+     "reps": "10",
+     "weight": 70,
+     "done": true
+    },
+    {
+     "name": "Plank",
+     "sets": 3,
+     "reps": "45 sn",
+     "weight": null,
+     "done": true
+    }
+   ],
+   "minutes": 60,
+   "kcal": 400,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "177168f9-97f4-4f63-8d79-997e98f7ae0c",
+   "date": "2026-11-25",
+   "programId": "960bb4f6-d03e-4e3b-9542-588f8e7fb539",
+   "title": "A Günü · Göğüs ve omuz",
+   "items": [
+    {
+     "name": "Bench press",
+     "sets": 4,
+     "reps": "8",
+     "weight": 60,
+     "done": true
+    },
+    {
+     "name": "Incline dumbbell press",
+     "sets": 3,
+     "reps": "10",
+     "weight": 22,
+     "done": true
+    },
+    {
+     "name": "Overhead press",
+     "sets": 3,
+     "reps": "8",
+     "weight": 35,
+     "done": true
+    },
+    {
+     "name": "Lateral raise",
+     "sets": 3,
+     "reps": "15",
+     "weight": 8,
+     "done": true
+    }
+   ],
+   "minutes": 55,
+   "kcal": 330,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "73632abc-c558-406d-9d6c-05c0bf9e3449",
+   "date": "2026-11-28",
+   "programId": null,
+   "title": "Halı saha",
+   "items": [],
+   "minutes": 70,
+   "kcal": 520,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "f3484dcf-1001-4f56-b5db-205ca11444de",
+   "date": "2026-12-01",
+   "programId": "228bbfca-bf99-4743-9493-e612e3a0ec4c",
+   "title": "B Günü · Sırt ve bacak",
+   "items": [
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": "8",
+     "weight": 80,
+     "done": true
+    },
+    {
+     "name": "Lat pulldown",
+     "sets": 3,
+     "reps": "10",
+     "weight": 55,
+     "done": true
+    },
+    {
+     "name": "Romanian deadlift",
+     "sets": 3,
+     "reps": "10",
+     "weight": 70,
+     "done": true
+    },
+    {
+     "name": "Plank",
+     "sets": 3,
+     "reps": "45 sn",
+     "weight": null,
+     "done": true
+    }
+   ],
+   "minutes": 60,
+   "kcal": 400,
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "9424757e-9526-4462-8df2-0dc77ad82a16",
+   "date": "2026-12-03",
+   "programId": "960bb4f6-d03e-4e3b-9542-588f8e7fb539",
+   "title": "A Günü · Göğüs ve omuz",
+   "items": [
+    {
+     "name": "Bench press",
+     "sets": 4,
+     "reps": "8",
+     "weight": 62.5,
+     "done": true
+    },
+    {
+     "name": "Incline dumbbell press",
+     "sets": 3,
+     "reps": "10",
+     "weight": 22,
+     "done": true
+    },
+    {
+     "name": "Overhead press",
+     "sets": 3,
+     "reps": "8",
+     "weight": 35,
+     "done": true
+    },
+    {
+     "name": "Lateral raise",
+     "sets": 3,
+     "reps": "15",
+     "weight": 8,
+     "done": true
+    }
+   ],
+   "minutes": 55,
+   "kcal": 330,
+   "note": "Bench press’te 62,5 kg yeni rekor",
+   "createdAt": 0
+  }
+ ],
+ "carReminders": [
+  {
+   "id": "3dde1657-9880-4dd3-a284-d36d79b08ae6",
+   "type": "sigorta",
+   "title": "Trafik sigortası",
+   "date": "2026-12-22",
+   "note": "Poliçe: Anadolu",
+   "createdAt": 0
+  },
+  {
+   "id": "fce2855a-3be2-4d49-b07b-7236179af761",
+   "type": "bakim",
+   "title": "Periyodik bakım",
+   "date": "2027-02-15",
+   "note": "90.000 km bakımı",
+   "createdAt": 0
+  },
+  {
+   "id": "eef01f4a-1ae3-4b73-b1f4-e412017bc124",
+   "type": "kasko",
+   "title": "Kasko",
+   "date": "2027-03-08",
+   "note": "",
+   "createdAt": 0
+  },
+  {
+   "id": "9b3302a8-4a33-486e-b78c-796b8cb797a0",
+   "type": "muayene",
+   "title": "Araç muayenesi",
+   "date": "2027-09-14",
+   "note": "",
+   "createdAt": 0
+  }
+ ],
+ "habits": [
+  {
+   "id": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "name": "Kitap okumak",
+   "createdAt": 0
+  },
+  {
+   "id": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "name": "Su içmek",
+   "createdAt": 1
+  },
+  {
+   "id": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "name": "Yürüyüş",
+   "createdAt": 2
+  },
+  {
+   "id": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "name": "Erken kalkmak",
+   "createdAt": 3
+  }
+ ],
+ "habitLog": [
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-01"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-01"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-02"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-02"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-02"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-03"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-03"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-03"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-03"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-04"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-04"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-04"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-05"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-05"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-06"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-06"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-06"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-07"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-07"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-07"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-08"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-08"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-09"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-09"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-09"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-10"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-10"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-10"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-11"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-11"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-12"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-12"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-12"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-13"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-13"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-13"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-13"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-14"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-14"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-14"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-15"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-15"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-16"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-16"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-16"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-17"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-17"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-17"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-18"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-18"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-19"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-19"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-19"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-20"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-20"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-20"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-21"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-21"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-22"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-22"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-22"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-23"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-23"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-23"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-23"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-24"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-24"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-24"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-25"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-25"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-26"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-26"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-26"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-27"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-27"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-27"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-28"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-28"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-29"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-11-29"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-29"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-30"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-30"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-11-30"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-12-01"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-12-01"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-12-02"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-12-02"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-12-02"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-12-03"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-12-03"
+  },
+  {
+   "habitId": "7a87eb87-798a-421e-998f-ea1e9e72cf3b",
+   "date": "2026-12-03"
+  },
+  {
+   "habitId": "1cfc78af-1c12-46fb-833e-8c87604fcc6a",
+   "date": "2026-12-03"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-12-04"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-12-04"
+  },
+  {
+   "habitId": "87d0638b-e53b-4172-b2c7-eda19313964b",
+   "date": "2026-11-28"
+  },
+  {
+   "habitId": "d82da6d3-1462-4097-84a6-b45a7b418a8b",
+   "date": "2026-11-29"
+  }
+ ],
+ "todos": [
+  {
+   "id": "108f1f9e-97f7-43bf-90c2-77099b976495",
+   "title": "Doğalgaz faturasını öde",
+   "date": "2026-12-04",
+   "time": null,
+   "done": false,
+   "note": "Son ödeme bugün",
+   "createdAt": 1,
+   "doneAt": 0
+  },
+  {
+   "id": "8a336b6e-3996-46e5-a792-3b5e05cc0488",
+   "title": "Diş hekimi randevusu",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "done": false,
+   "note": "",
+   "createdAt": 2,
+   "doneAt": 0
+  },
+  {
+   "id": "d1fcfa34-7413-4212-b0fb-4d838303a08c",
+   "title": "Kargoyu iade et",
+   "date": null,
+   "time": null,
+   "done": false,
+   "note": "",
+   "createdAt": 3,
+   "doneAt": 0
+  },
+  {
+   "id": "637d043b-2fb3-4fc3-8ac4-7ea7e4b2822d",
+   "title": "Kışlık lastik tak",
+   "date": "2026-12-12",
+   "time": null,
+   "done": false,
+   "note": "",
+   "createdAt": 4,
+   "doneAt": 0
+  },
+  {
+   "id": "5fe2cf64-cf64-4ff2-817f-4f45e68fc370",
+   "title": "Kitabı kütüphaneye iade et",
+   "date": "2026-12-02",
+   "time": null,
+   "done": true,
+   "note": "",
+   "createdAt": 0,
+   "doneAt": 5
+  }
+ ],
+ "notes": [
+  {
+   "id": "c6f5f3b0-49a7-486d-bee5-3d0c9b2b8da3",
+   "text": "Hediye fikirleri\nKulaklık, termos, kitap",
+   "createdAt": 1,
+   "updatedAt": 1796313600000
+  },
+  {
+   "id": "9b4c112f-6ec6-41c0-9d9c-16ee0677caa3",
+   "text": "Lastik ölçüsü\n205/55 R16",
+   "createdAt": 2,
+   "updatedAt": 1795708800000
+  }
+ ],
+ "shop": [
+  {
+   "id": "eec50105-60c4-4fde-8c57-8e478a0d64ed",
+   "name": "Süt",
+   "done": false,
+   "createdAt": 0
+  },
+  {
+   "id": "95c6aa8e-9b28-44e1-8ed6-d714c8567807",
+   "name": "Ekmek",
+   "done": true,
+   "createdAt": 1
+  },
+  {
+   "id": "21478ba6-2637-4bcd-b471-c1d6a6b057b0",
+   "name": "Yumurta",
+   "done": false,
+   "createdAt": 2
+  },
+  {
+   "id": "78faf484-915b-4486-84c6-d8ff5a0a5099",
+   "name": "Peynir",
+   "done": false,
+   "createdAt": 3
+  },
+  {
+   "id": "e3e31486-bef7-405b-8fde-6e25b96598f7",
+   "name": "Domates",
+   "done": true,
+   "createdAt": 4
+  },
+  {
+   "id": "c210d00e-6bd5-4ff8-804d-d9814ee1bb6b",
+   "name": "Zeytinyağı",
+   "done": false,
+   "createdAt": 5
+  }
+ ],
+ "shopFreq": [
+  {
+   "name": "Süt",
+   "count": 9,
+   "last": 0
+  },
+  {
+   "name": "Ekmek",
+   "count": 8,
+   "last": 0
+  },
+  {
+   "name": "Yumurta",
+   "count": 6,
+   "last": 0
+  },
+  {
+   "name": "Muz",
+   "count": 4,
+   "last": 0
+  },
+  {
+   "name": "Yoğurt",
+   "count": 4,
+   "last": 0
+  },
+  {
+   "name": "Kahve",
+   "count": 3,
+   "last": 0
+  },
+  {
+   "name": "Deterjan",
+   "count": 2,
+   "last": 0
+  }
+ ]
+}

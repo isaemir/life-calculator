@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telefon koyu moddayken -->
+    <style name="LCTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/lc_bg</item>
+        <item name="android:statusBarColor">@color/lc_bg</item>
+        <item name="android:navigationBarColor">@color/lc_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/lc_gold</item>
+    </style>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Life Calculator Android uygulaması: web uygulaması APK içinde, internetsiz çalışır; bildirimler telefonda kurulur -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.isaemir.lifecalculator">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+
+    <application
+        android:label="Life Calculator"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/LCTheme"
+        android:allowBackup="true"
+        android:supportsRtl="false"
+        android:hardwareAccelerated="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Hatırlatmalar: alarm ve telefon açılışı -->
+        <receiver
+            android:name=".AlarmReceiver"
+            android:exported="false" />
+        <!-- Kur alarmı: yaklaşık 15 dakikada bir kontrol -->
+        <receiver
+            android:name=".FxReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name=".FilesProvider"
+            android:authorities="com.isaemir.lifecalculator.files"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>
